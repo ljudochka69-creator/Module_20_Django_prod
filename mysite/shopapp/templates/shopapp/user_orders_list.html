@@ -1,0 +1,26 @@
+{% extends 'shopapp/base.html' %}
+{% load cache %}
+
+{% block title %}
+  Orders of {{ owner.first_name|default:owner.username }}
+{% endblock %}
+
+{% block body %}
+  <h1>
+    {% if orders %}
+      Пользователь ({{ owner.first_name|default:owner.username }}) выполнил следующие заказы:
+    {% else %}
+      У пользователя ({{ owner.first_name|default:owner.username }}) ещё нет заказов
+    {% endif %}
+  </h1>
+
+  {% cache 300 user_orders owner.pk %}
+    <ul>
+        {% for order in orders %}
+        <li>
+            № {{ order.pk }} — {{ order.created_at|date:"d.m.Y H:i" }} ({{ order.products.count }} товаров)
+        </li>
+        {% endfor %}
+    </ul>
+  {% endcache %}
+{% endblock %}

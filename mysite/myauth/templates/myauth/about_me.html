@@ -1,0 +1,31 @@
+{% extends 'myauth/base.html' %}
+{% load cache %}
+
+{% block title %}
+  About me
+{% endblock %}
+
+{% block body %}
+  <h1>About me</h1>
+  <div>
+    Products available: {% now "u" %}
+  </div>
+  {% if object.avatar %}
+    <img src="{{ object.avatar.url }}" alt="avatar" width="200">
+  {% else %}
+    <p>У вас пока нет аватарки.</p>
+  {% endif %}
+
+  {% cache 300 userinfo object.user.pk %}
+    <p>First name: {{ object.user.first_name }}</p>
+    <p>Last name: {{ object.user.last_name }}</p>
+    <p>Email: {{ object.user.email }}</p>
+    <p>Bio: {{ object.bio }}</p>
+  {% endcache %}
+
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save profile</button>
+  </form>
+{% endblock %}

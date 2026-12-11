@@ -1,0 +1,19 @@
+{% extends 'myauth/base.html' %}
+
+{% block title %}Users{% endblock %}
+
+{% block body %}
+  <h1>Users</h1>
+  <ul>
+    {% for profile in users %}
+      <li>
+        <a href="{% url 'myauth:user-details' pk=profile.pk %}">
+          {{ profile.user.username }}
+        </a>
+        {% if profile.avatar %}
+          <img src="{{ profile.avatar.url }}" alt="avatar" width="40">
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endblock %}

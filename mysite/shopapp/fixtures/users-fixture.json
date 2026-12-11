@@ -1,0 +1,36 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "",
+      "is_superuser": false,
+      "username": "admin",
+      "first_name": "",
+      "last_name": "",
+      "email": "",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-10-18T14:32:00.452Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 4,
+    "fields": {
+      "password": "",
+      "is_superuser": false,
+      "username": "John",
+      "first_name": "John",
+      "last_name": "White",
+      "email": "john99@mail.ru",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-11-14T20:44:26Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  }
+]

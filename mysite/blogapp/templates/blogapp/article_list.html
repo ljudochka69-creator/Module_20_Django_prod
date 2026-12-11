@@ -1,0 +1,28 @@
+{% extends 'blogapp/base.html' %}
+
+{% block title %}
+    Статьи
+{% endblock %}
+
+{% block body %}
+    <h1>Список статей</h1>
+    <ol>
+        {% for article in articles %}
+            <li>
+                <h2>{{ article.title }}</h2>
+                <p>
+                    <a href="{% url 'blogapp:article' pk=article.pk %}">{{ article.title }}</a>
+                </p>
+                <p>Опубликовано: {{ article.pub_date|date:"d.m.Y H:i" }}</p>
+                <p>Автор: {{ article.author.name }}</p>
+                <p>Категория: {{ article.category.name }}</p>
+                <p>
+                    Теги:
+                    {% for tag in article.tags.all %}
+                        {{ tag.name }}{% if not forloop.last %},{% endif %}
+                    {% endfor %}
+                </p>
+            </li>
+        {% endfor %}
+    </ol>
+{% endblock %}

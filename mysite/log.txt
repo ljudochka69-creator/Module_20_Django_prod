@@ -1,0 +1,1717 @@
+2026-12-01 03:07:30,739 [INFO] shopapp.views: Rendering shop index
+2026-12-01 03:07:30,914 [INFO] shopapp.views: Rendering shop index
+2026-12-01 03:07:31,202 [INFO] shopapp.views: Rendering shop index
+2026-12-01 03:08:27,806 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-01 03:08:28,149 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-01 03:09:48,741 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-01 03:09:49,071 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-01 03:09:56,713 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-01 03:09:57,053 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-01 03:28:00,939 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-01 03:28:01,256 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-01 03:29:06,584 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-01 03:29:06,838 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-01 03:31:56,899 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-01 03:33:45,842 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-01 03:41:25,328 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-01 03:41:28,976 [INFO] shopapp.views: Rendering shop index
+2026-12-01 03:43:29,950 [ERROR] django.security.DisallowedHost: Invalid HTTP_HOST header: 'localhost:8000'. You may need to add 'localhost' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\utils\deprecation.py", line 440, in __call__
+    response = self.process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\http\request.py", line 210, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'localhost:8000'. You may need to add 'localhost' to ALLOWED_HOSTS.
+2026-12-01 03:43:30,066 [ERROR] django.security.DisallowedHost: Invalid HTTP_HOST header: 'localhost:8000'. You may need to add 'localhost' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\utils\deprecation.py", line 440, in __call__
+    response = self.process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\http\request.py", line 210, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'localhost:8000'. You may need to add 'localhost' to ALLOWED_HOSTS.
+2026-12-04 01:38:19,768 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 02:09:47,779 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 02:14:44,184 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-04 02:14:44,560 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 02:22:48,117 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-04 03:04:50,292 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:05:06,982 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\models.py changed, reloading.
+2026-12-04 03:05:07,336 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:05:35,265 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:06:48,141 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\forms.py changed, reloading.
+2026-12-04 03:06:48,538 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:15:50,701 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-04 03:15:51,128 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:17:01,033 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-04 03:17:01,418 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:28:29,195 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:35:52,617 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:40:38,117 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-04 03:40:38,539 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:41:30,415 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-04 03:41:30,804 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:46:00,365 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-04 03:46:07,753 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'shopapp_product_import-product-csv' not found. 'shopapp_product_import-product-csv' is not a valid view function or pattern name.
+2026-12-04 03:46:07,893 [WARNING] django.request: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+2026-12-04 03:46:09,495 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'shopapp_product_import-product-csv' not found. 'shopapp_product_import-product-csv' is not a valid view function or pattern name.
+2026-12-04 03:46:09,590 [WARNING] django.request: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+2026-12-04 03:47:42,102 [WARNING] django.request: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+2026-12-04 03:47:42,116 [ERROR] django.request: Internal Server Error: /admin/jsi18n/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\middleware.py", line 152, in __call__
+    response = toolbar.process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\timer.py", line 72, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\headers.py", line 49, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\redirects.py", line 43, in process_request
+    response = super().process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\profiling.py", line 164, in process_request
+    return self.profiler.runcall(super().process_request, request)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ljudochka\AppData\Local\Python\pythoncore-3.14-64\Lib\cProfile.py", line 110, in runcall
+    self.enable()
+    ~~~~~~~~~~~^^
+ValueError: Another profiling tool is already active
+2026-12-04 03:48:03,141 [WARNING] django.request: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+2026-12-04 03:48:07,295 [WARNING] django.request: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+2026-12-05 16:32:53,080 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 16:33:49,845 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-05 16:45:27,565 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-05 16:45:28,020 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 16:50:20,646 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-05 16:50:21,047 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 16:51:13,576 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-05 16:51:13,979 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 16:51:16,450 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-05 16:51:16,871 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 16:52:07,299 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-product-csv/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py", line 94, in import_csv
+    Product(**row)
+    ~~~~~~~^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\base.py", line 610, in __init__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Product() got unexpected keyword arguments: ' descriotion', ' price', ' discount'
+2026-12-05 16:54:38,956 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-product-csv/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py", line 94, in import_csv
+    Product(**row)
+    ~~~~~~~^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\base.py", line 610, in __init__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Product() got unexpected keyword arguments: 'descriotion'
+2026-12-05 16:55:13,220 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-product-csv/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py", line 94, in import_csv
+    Product(**row)
+    ~~~~~~~^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\base.py", line 610, in __init__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Product() got unexpected keyword arguments: 'descriotion'
+2026-12-05 16:56:05,305 [ERROR] django.request: Internal Server Error: /admin/shopapp/product/import-product-csv/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 1900, in to_python
+    decimal_value = decimal.Decimal(value)
+decimal.InvalidOperation: [<class 'decimal.ConversionSyntax'>]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py", line 97, in import_csv
+    Product.objects.bulk_create(products)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\query.py", line 916, in bulk_create
+    returned_columns = self._batched_insert(
+        objs_without_pk,
+    ...<4 lines>...
+        unique_fields=unique_fields,
+    )
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\query.py", line 2204, in _batched_insert
+    self._insert(
+    ~~~~~~~~~~~~^
+        item,
+        ^^^^^
+    ...<5 lines>...
+        returning_fields=returning_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\query.py", line 2166, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1953, in execute_sql
+    for sql, params in self.as_sql():
+                       ~~~~~~~~~~~^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1842, in as_sql
+    value = field_prepare(value)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1765, in prepare_value
+    return field.get_db_prep_save(value, connection=self.connection)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 1051, in get_db_prep_save
+    return self.get_db_prep_value(value, connection=connection, prepared=False)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 1916, in get_db_prep_value
+    value = super().get_db_prep_value(value, connection, prepared)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 1044, in get_db_prep_value
+    value = self.get_prep_value(value)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 1923, in get_prep_value
+    return self.to_python(value)
+           ~~~~~~~~~~~~~~^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\fields\__init__.py", line 1902, in to_python
+    raise exceptions.ValidationError(
+    ...<3 lines>...
+    )
+django.core.exceptions.ValidationError: ['ַםאקוםטו “ "2299.00"” המכזםמ בûעü הוסÿעטקםûל קטסכמל.']
+2026-12-05 16:57:45,901 [WARNING] django.request: Not Found: /admin/shopapp/products
+2026-12-05 17:15:37,448 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:15:37,877 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:17:08,416 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:17:08,834 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:19:51,658 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:19:52,070 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:20:12,440 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:20:12,856 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:21:05,914 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:21:06,352 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:22:25,642 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:22:26,051 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:23:21,163 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:23:21,584 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:24:09,282 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:24:09,673 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:27:34,022 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:27:34,410 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-05 17:56:36,122 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-05 17:56:36,538 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:41:43,307 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:42:13,321 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 01:42:13,733 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:48:27,566 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 01:48:28,010 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:48:42,114 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 01:48:42,542 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:50:12,445 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-06 01:50:12,849 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:55:45,593 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-06 01:55:46,022 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:56:18,017 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-06 01:56:18,443 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:58:50,802 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py changed, reloading.
+2026-12-06 01:58:51,219 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 01:58:57,817 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 01:59:14,559 [WARNING] django.request: Method Not Allowed: /shop/api/products/upload_csv/
+2026-12-06 02:03:09,527 [ERROR] django.request: Internal Server Error: /shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\rest_framework\viewsets.py", line 124, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\views.py", line 105, in upload_csv
+    serializer = self.get.serializer(products, many=True)
+                 ^^^^^^^^
+AttributeError: 'ProductViewSet' object has no attribute 'get'
+2026-12-06 02:04:05,797 [WARNING] django.request: Method Not Allowed: /shop/api/products/upload_csv/
+2026-12-06 02:04:06,675 [WARNING] django.request: Method Not Allowed: /shop/api/products/upload_csv/
+2026-12-06 02:13:36,008 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\views.py changed, reloading.
+2026-12-06 02:13:36,469 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:16:00,310 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:18:39,847 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\models.py changed, reloading.
+2026-12-06 02:18:40,238 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:19:07,202 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:19:35,787 [WARNING] django.request: Not Found: /arcicles
+2026-12-06 02:19:46,163 [WARNING] django.request: Not Found: /arcicles/2
+2026-12-06 02:19:53,898 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\urls.py changed, reloading.
+2026-12-06 02:19:54,276 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:20:48,364 [WARNING] django.request: Not Found: /articles/2
+2026-12-06 02:21:02,355 [WARNING] django.request: Not Found: /articles/
+2026-12-06 02:21:16,357 [WARNING] django.request: Not Found: /blogapp/articles/
+2026-12-06 02:22:14,539 [ERROR] django.request: Internal Server Error: /blog/articles/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: blogapp_article.published_at
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\defaulttags.py", line 202, in render
+    len_values = len(values)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\query.py", line 455, in __len__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\query.py", line 2287, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\query.py", line 131, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1643, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 281, in execute
+    return self._record(super().execute, sql, params)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\sql\tracking.py", line 201, in _record
+    return method(sql, params)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: blogapp_article.published_at
+2026-12-06 02:22:57,930 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\models.py changed, reloading.
+2026-12-06 02:22:58,340 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:23:37,358 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\models.py changed, reloading.
+2026-12-06 02:23:37,761 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:28:00,316 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\admin.py changed, reloading.
+2026-12-06 02:28:00,725 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:28:04,176 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\admin.py changed, reloading.
+2026-12-06 02:28:04,563 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:29:19,542 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\admin.py changed, reloading.
+2026-12-06 02:29:19,943 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 02:29:50,516 [WARNING] django.request: Not Found: /admin/blockapp
+2026-12-06 02:42:44,870 [ERROR] django.request: Internal Server Error: /blog/articles/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 135, in render
+    compiled_parent = self.get_parent(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 132, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 110, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: blockapp/base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 109, in render
+    reraise(exc, self.backend)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: blockapp/base.html
+2026-12-06 02:42:45,862 [ERROR] django.request: Internal Server Error: /blog/articles/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 135, in render
+    compiled_parent = self.get_parent(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 132, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader_tags.py", line 110, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: blockapp/base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 109, in render
+    reraise(exc, self.backend)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\backends\django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: blockapp/base.html
+2026-12-06 02:59:19,113 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\views.py changed, reloading.
+2026-12-06 02:59:19,561 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:01:23,462 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\views.py changed, reloading.
+2026-12-06 03:01:23,874 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:03:37,885 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\views.py changed, reloading.
+2026-12-06 03:03:38,282 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:07:08,499 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\views.py changed, reloading.
+2026-12-06 03:07:08,907 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:08:43,102 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\urls.py changed, reloading.
+2026-12-06 03:08:43,550 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:08:59,546 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\views.py changed, reloading.
+2026-12-06 03:08:59,937 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:09:45,275 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\urls.py changed, reloading.
+2026-12-06 03:09:45,675 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:20:32,682 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\models.py changed, reloading.
+2026-12-06 03:20:33,123 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:20:54,555 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\models.py changed, reloading.
+2026-12-06 03:20:54,981 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:21:06,932 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\models.py changed, reloading.
+2026-12-06 03:21:07,345 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:21:24,566 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\views.py changed, reloading.
+2026-12-06 03:21:24,954 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:24:56,780 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\urls.py changed, reloading.
+2026-12-06 03:24:57,188 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:25:53,067 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\urls.py changed, reloading.
+2026-12-06 03:25:53,455 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:26:29,369 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\urls.py changed, reloading.
+2026-12-06 03:26:29,748 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:28:33,809 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\urls.py changed, reloading.
+2026-12-06 03:28:34,213 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:28:58,434 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\sitemaps.py changed, reloading.
+2026-12-06 03:28:58,823 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:29:31,008 [ERROR] django.request: Internal Server Error: /sitemap.xml
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 23, in inner
+    response = func(request, *args, **kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 121, in sitemap
+    lastmod = _get_latest_lastmod(lastmod, site_lastmod)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 36, in _get_latest_lastmod
+    new_lastmod = datetime.datetime.combine(new_lastmod, datetime.time.min)
+TypeError: combine() argument 1 must be datetime.date, not int
+2026-12-06 03:30:27,931 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\mysite\settings.py changed, reloading.
+2026-12-06 03:30:28,327 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:30:32,050 [ERROR] django.request: Internal Server Error: /sitemap.xml
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 23, in inner
+    response = func(request, *args, **kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 121, in sitemap
+    lastmod = _get_latest_lastmod(lastmod, site_lastmod)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 36, in _get_latest_lastmod
+    new_lastmod = datetime.datetime.combine(new_lastmod, datetime.time.min)
+TypeError: combine() argument 1 must be datetime.date, not int
+2026-12-06 03:30:33,544 [ERROR] django.request: Internal Server Error: /sitemap.xml
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 23, in inner
+    response = func(request, *args, **kwargs)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 121, in sitemap
+    lastmod = _get_latest_lastmod(lastmod, site_lastmod)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\contrib\sitemaps\views.py", line 36, in _get_latest_lastmod
+    new_lastmod = datetime.datetime.combine(new_lastmod, datetime.time.min)
+TypeError: combine() argument 1 must be datetime.date, not int
+2026-12-06 03:32:44,411 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\sitemap.py changed, reloading.
+2026-12-06 03:32:44,814 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:33:09,666 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\blogapp\sitemap.py changed, reloading.
+2026-12-06 03:33:10,079 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:36:51,389 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\forms.py changed, reloading.
+2026-12-06 03:36:51,817 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:46:12,720 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\common.py changed, reloading.
+2026-12-06 03:46:13,142 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:51:01,712 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:51:05,228 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 03:51:05,643 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:52:39,664 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\common.py changed, reloading.
+2026-12-06 03:52:40,075 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:53:24,665 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 03:53:25,068 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:55:32,730 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 03:55:33,153 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:56:39,746 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 03:56:40,150 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 03:58:20,524 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 03:58:20,950 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 04:00:25,286 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:00:30,983 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:06:21,134 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 04:06:21,538 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 04:06:53,698 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:06:54,335 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:07:00,942 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:07:17,399 [WARNING] django.request: Not Found: /admin/shopapp/orders/
+2026-12-06 04:07:24,312 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:09:32,280 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:03,070 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:03,926 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:04,165 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:04,372 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:04,564 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:04,768 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:04,964 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:05,163 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:05,387 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:40,721 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:41,489 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:12:41,742 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/orders_changelist.html
+2026-12-06 04:13:33,371 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 04:13:33,810 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 04:13:37,332 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 04:13:37,739 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 04:13:40,692 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/order/orders_changelist.html
+2026-12-06 04:13:41,477 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/order/orders_changelist.html
+2026-12-06 04:15:03,290 [ERROR] django.request: Internal Server Error: /admin/shopapp/order/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: admin/shopapp/order/orders_changelist.html
+2026-12-06 04:16:58,168 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\mysite\shopapp\admin.py changed, reloading.
+2026-12-06 04:16:58,578 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-06 04:18:46,998 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:18:48,973 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:03,616 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:03,955 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:04,155 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:04,376 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:04,616 [ERROR] django.request: Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\middleware.py", line 152, in __call__
+    response = toolbar.process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\timer.py", line 72, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\headers.py", line 49, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\redirects.py", line 43, in process_request
+    response = super().process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\profiling.py", line 164, in process_request
+    return self.profiler.runcall(super().process_request, request)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ljudochka\AppData\Local\Python\pythoncore-3.14-64\Lib\cProfile.py", line 110, in runcall
+    self.enable()
+    ~~~~~~~~~~~^^
+ValueError: Another profiling tool is already active
+2026-12-06 04:25:04,774 [ERROR] django.request: Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\middleware.py", line 152, in __call__
+    response = toolbar.process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\timer.py", line 72, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\headers.py", line 49, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\redirects.py", line 43, in process_request
+    response = super().process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\profiling.py", line 164, in process_request
+    return self.profiler.runcall(super().process_request, request)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ljudochka\AppData\Local\Python\pythoncore-3.14-64\Lib\cProfile.py", line 110, in runcall
+    self.enable()
+    ~~~~~~~~~~~^^
+ValueError: Another profiling tool is already active
+2026-12-06 04:25:04,939 [ERROR] django.request: Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\middleware.py", line 152, in __call__
+    response = toolbar.process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\timer.py", line 72, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\headers.py", line 49, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\redirects.py", line 43, in process_request
+    response = super().process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\import_export\.venv\Lib\site-packages\debug_toolbar\panels\profiling.py", line 164, in process_request
+    return self.profiler.runcall(super().process_request, request)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ljudochka\AppData\Local\Python\pythoncore-3.14-64\Lib\cProfile.py", line 110, in runcall
+    self.enable()
+    ~~~~~~~~~~~^^
+ValueError: Another profiling tool is already active
+2026-12-06 04:25:05,062 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:05,398 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:05,584 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:06,434 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:06,618 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:06,794 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:07,164 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:07,373 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:07,547 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:07,752 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:07,934 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-06 04:25:08,115 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-08 00:54:25,314 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 00:55:57,506 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\mysite\settings.py changed, reloading.
+2026-12-08 00:55:57,893 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 00:56:03,176 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-08 00:56:27,757 [INFO] shopapp.views: Rendering shop index
+2026-12-08 00:58:21,605 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\mysite\settings.py changed, reloading.
+2026-12-08 00:58:22,032 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 00:59:43,929 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\myauth\views.py changed, reloading.
+2026-12-08 00:59:44,345 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:01:31,182 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\myauth\views.py changed, reloading.
+2026-12-08 01:01:31,594 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:02:03,314 [WARNING] django.request: Not Found: /myauth/cookie/get/
+2026-12-08 01:04:15,243 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\myauth\views.py changed, reloading.
+2026-12-08 01:04:15,655 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:04:47,376 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\myauth\views.py changed, reloading.
+2026-12-08 01:04:47,776 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:04:53,358 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\myauth\views.py changed, reloading.
+2026-12-08 01:04:53,764 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:06:34,550 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\urls.py changed, reloading.
+2026-12-08 01:06:34,943 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:07:52,614 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\urls.py changed, reloading.
+2026-12-08 01:07:53,036 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:08:09,346 [INFO] shopapp.views: Rendering shop index
+2026-12-08 01:14:45,793 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 01:14:46,209 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:15:54,438 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 01:15:54,814 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:18:50,298 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 01:18:50,701 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:19:42,261 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 01:19:42,676 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:19:50,078 [INFO] shopapp.views: Rendering shop index
+2026-12-08 01:20:36,430 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 01:20:36,829 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:22:38,389 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 01:22:38,795 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:23:21,971 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\urls.py changed, reloading.
+2026-12-08 01:23:22,355 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 01:24:00,818 [INFO] shopapp.views: Rendering shop index
+2026-12-08 01:27:41,055 [INFO] shopapp.views: Rendering shop index
+2026-12-08 02:44:28,490 [WARNING] django.request: Not Found: /accounts
+2026-12-08 02:44:36,482 [ERROR] django.request: Internal Server Error: /media/users/user_2/avatars/reka_derevia_krasnyj_151405_3840x2400.jpg
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\middleware.py", line 152, in __call__
+    response = toolbar.process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\timer.py", line 72, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\headers.py", line 49, in process_request
+    return super().process_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\redirects.py", line 43, in process_request
+    response = super().process_request(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\__init__.py", line 247, in process_request
+    return self.get_response(request)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\debug_toolbar\panels\profiling.py", line 164, in process_request
+    return self.profiler.runcall(super().process_request, request)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ljudochka\AppData\Local\Python\pythoncore-3.14-64\Lib\cProfile.py", line 110, in runcall
+    self.enable()
+    ~~~~~~~~~~~^^
+ValueError: Another profiling tool is already active
+2026-12-08 02:53:17,565 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 02:53:18,018 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 02:54:38,810 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 02:54:39,214 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 02:57:26,744 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 02:57:27,148 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 02:59:10,965 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 02:59:11,364 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 02:59:50,303 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-08 02:59:50,691 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-08 03:03:02,338 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\mysite\settings.py changed, reloading.
+2026-12-08 03:03:02,749 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:03:39,551 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:09:15,624 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-10 02:09:16,039 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:09:48,018 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-10 02:09:48,418 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:10:14,977 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-10 02:10:15,401 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:14:56,761 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\urls.py changed, reloading.
+2026-12-10 02:14:57,182 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:15:04,463 [WARNING] django.request: Not Found: /favicon.ico
+2026-12-10 02:16:09,291 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\urls.py changed, reloading.
+2026-12-10 02:16:09,723 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:18:48,692 [ERROR] django.request: Internal Server Error: /shop/users/1/orders/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 135, in render
+    compiled_parent = self.get_parent(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 132, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 110, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 109, in render
+    reraise(exc, self.backend)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base.html
+2026-12-10 02:20:57,377 [ERROR] django.request: Internal Server Error: /shop/users/2/orders/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 135, in render
+    compiled_parent = self.get_parent(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 132, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 110, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 109, in render
+    reraise(exc, self.backend)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base.html
+2026-12-10 02:21:04,644 [WARNING] django.request: Not Found: /shop/users/6/orders/
+2026-12-10 02:21:12,609 [WARNING] django.request: Not Found: /shop/users/orders/
+2026-12-10 02:21:18,491 [ERROR] django.request: Internal Server Error: /shop/users/3/orders/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\test\utils.py", line 113, in instrumented_test_render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 1107, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 1068, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 135, in render
+    compiled_parent = self.get_parent(context)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 132, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 110, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 109, in render
+    reraise(exc, self.backend)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base.html
+2026-12-10 02:30:43,933 [ERROR] django.request: Internal Server Error: /shop/users/1/orders/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\defaulttags.py", line 1067, in find_library
+    return parser.libraries[name]
+           ~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'shopapp_tags'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 602, in parse
+    raise self.error(token, e)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 307, in do_extends
+    nodelist = parser.parse()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 602, in parse
+    raise self.error(token, e)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\defaulttags.py", line 1129, in load
+    lib = find_library(parser, name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\defaulttags.py", line 1069, in find_library
+    raise TemplateSyntaxError(
+    ...<5 lines>...
+    )
+django.template.exceptions.TemplateSyntaxError: Template: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\templates\shopapp\user_orders_list.html, 'shopapp_tags' is not a registered tag library. Must be one of:
+admin_filters
+admin_list
+admin_modify
+admin_urls
+auth
+cache
+debug_toolbar
+i18n
+l10n
+log
+rest_framework
+static
+tz
+2026-12-10 02:31:07,363 [ERROR] django.request: Internal Server Error: /shop/users/1/orders/
+Traceback (most recent call last):
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\core\handlers\base.py", line 222, in _get_response
+    response = response.render()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\engine.py", line 186, in get_template
+    template, origin = self.find_template(template_name)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 602, in parse
+    raise self.error(token, e)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 307, in do_extends
+    nodelist = parser.parse()
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 602, in parse
+    raise self.error(token, e)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\loader_tags.py", line 235, in do_block
+    nodelist = parser.parse(("endblock",))
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 602, in parse
+    raise self.error(token, e)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\templatetags\cache.py", line 84, in do_cache
+    nodelist = parser.parse(("endcache",))
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 602, in parse
+    raise self.error(token, e)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 600, in parse
+    compiled_result = compile_func(self, token)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\defaulttags.py", line 894, in do_for
+    nodelist_loop = parser.parse(
+        (
+    ...<2 lines>...
+        )
+    )
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 556, in parse
+    raise self.error(token, e)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 554, in parse
+    filter_expression = self.compile_filter(token.contents)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 693, in compile_filter
+    return FilterExpression(token, self)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 788, in __init__
+    filter_func = parser.find_filter(filter_name)
+  File "H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\.venv\Lib\site-packages\django\template\base.py", line 699, in find_filter
+    raise TemplateSyntaxError("Invalid filter: '%s'" % filter_name)
+django.template.exceptions.TemplateSyntaxError: Template: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\templates\shopapp\user_orders_list.html, Invalid filter: 'ru_pluralize'
+2026-12-10 02:41:49,444 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\views.py changed, reloading.
+2026-12-10 02:41:49,892 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:49:22,406 [INFO] django.utils.autoreload: H:\Skillbox\Python-פנוילגמנך Django\python_django\Django_Cache\mysite\shopapp\urls.py changed, reloading.
+2026-12-10 02:49:22,800 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2026-12-10 02:50:33,175 [WARNING] django.request: Not Found: /shop/users/10/orders/export/

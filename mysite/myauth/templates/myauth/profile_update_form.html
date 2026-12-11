@@ -1,0 +1,18 @@
+{% extends 'myauth/base.html' %}
+
+{% block title %}Update profile{% endblock %}
+
+{% block body %}
+  <h1>Update profile of {{ object.user.username }}</h1>
+
+  {% if object.avatar %}
+    <img src="{{ object.avatar.url }}" alt="avatar" width="150">
+  {% endif %}
+
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ user_form.as_p }}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+  </form>
+{% endblock %}
