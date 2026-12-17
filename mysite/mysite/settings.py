@@ -72,9 +72,6 @@ INSTALLED_APPS = [
 
     'shopapp.apps.ShopappConfig',
     'myauth.apps.MyauthConfig',
-    'requestdataapp.apps.RequestdataappConfig',
-    'myapiapp.apps.MyapiappConfig',
-    "blogapp.apps.BlogappConfig",
 ]
 
 MIDDLEWARE = [
