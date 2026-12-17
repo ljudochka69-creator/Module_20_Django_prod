@@ -209,7 +209,7 @@ LOGIN_REDIRECT_URL = reverse_lazy("myauth:about-me" )
 LOGOUT_REDIRECT_URL = reverse_lazy("myauth:login")    
 LOGIN_URL = reverse_lazy("myauth:login"  )
 
-LOGLEVEL = getenv("DJANGO_LOGLEVEL", "info").upper()
+LOGLEVEL = (os.getenv("DJANGO_LOGLEVEL") or "info").upper()
 
 LOGFILE_NAME = BASE_DIR / "log.txt"
 #LOGFILE_SIZE = 400
