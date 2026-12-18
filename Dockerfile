@@ -7,7 +7,8 @@ FROM python:3.14
 # You can make both streams unbuffered
 # by passing the -u command-line option
 # or setting the PYTHONUNBUFFERED environment variable.
-ENV PYTHONUNBUFFERED=1
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1
 
 WORKDIR /app
 
@@ -18,4 +19,6 @@ RUN poetry install
 
 COPY mysite .
 
-CMD ["gunicorn", "mysite.wsgi:application", "--bind", "0.0.0:8000"]
+EXPOSE 8000
+
+CMD ["gunicorn", "mysite.wsgi:application", "--bind", "0.0.0.0:8000"]
