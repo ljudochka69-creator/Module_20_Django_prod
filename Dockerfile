@@ -17,7 +17,7 @@ RUN poetry config virtualenvs.create false --local
 COPY pyproject.toml poetry.lock ./
 RUN poetry install
 
-COPY mysite .
+COPY . .
 
 EXPOSE 8000
 
